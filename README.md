@@ -4,26 +4,28 @@ Lecture code for [Aggregates & Seeding](https://marcylabschool.gitbook.io/marcy-
 
 ## Setup
 
-Run the seed file to create and populate `games_db`:
+**1. Create the database:**
 
-**Mac:**
 ```sh
-psql -f games_seed.sql
+createdb games_db                    # Mac
+sudo -u postgres createdb games_db   # Windows/WSL
 ```
 
-**Windows/WSL:**
+**2. Run the seed file to populate it:**
+
 ```sh
-sudo -u postgres psql -f games_seed.sql
+psql -f games_seed.sql                    # Mac
+sudo -u postgres psql -f games_seed.sql   # Windows/WSL
 ```
 
-Then connect:
+**3. Connect:**
 
 ```sh
-psql games_db          # Mac
-sudo -u postgres psql games_db   # Windows/WSL
+psql games_db                        # Mac
+sudo -u postgres psql games_db       # Windows/WSL
 ```
 
 ## Files
 
-- `games_seed.sql` — creates and seeds the `games_db` database
+- `games_seed.sql` — creates the schema and seeds `games_db` with sample data
 - `queries.sql` — aggregate and GROUP BY practice queries

@@ -1,6 +1,6 @@
-DROP DATABASE IF EXISTS games_db;
-CREATE DATABASE games_db;
 \c games_db
+
+DROP TABLE IF EXISTS games;
 
 CREATE TABLE games (
   game_id       SERIAL        PRIMARY KEY,
